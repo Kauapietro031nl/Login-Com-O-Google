@@ -1,0 +1,187 @@
+
+:root {
+  --primary: #4361ee;
+  --primary-dark: #3a56d4;
+  --secondary: #7209b7;
+  --text: #333333;
+  --text-light: #666666;
+  --background: #f8f9fa;
+  --card-bg: #ffffff;
+  --border: #e0e0e0;
+  --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --shadow-hover: 0 8px 24px rgba(0, 0, 0, 0.12);
+  --success: #4caf50;
+  --danger: #f44336;
+  --radius: 12px;
+  --transition: all 0.3s ease;
+}
+
+.login-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 20px;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.login-card {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 40px;
+  width: 100%;
+  max-width: 440px;
+  text-align: center;
+  transition: var(--transition);
+}
+
+.login-card:hover {
+  box-shadow: var(--shadow-hover);
+}
+
+.login-card h1 {
+  margin-bottom: 30px;
+  color: var(--text);
+  font-weight: 600;
+  font-size: 28px;
+}
+
+.btn-social {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 14px 20px;
+  border: none;
+  border-radius: var(--radius);
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: var(--transition);
+  margin-bottom: 15px;
+}
+
+.btn-google {
+  background: #ffffff;
+  color: #757575;
+  border: 1px solid var(--border);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.btn-google:hover {
+  background: #f5f5f5;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.btn-google i {
+  margin-right: 12px;
+  font-size: 18px;
+  color: #db4437;
+}
+
+.profile-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.profile-container h1 {
+  text-align: center;
+  margin-bottom: 40px;
+  color: var(--text);
+  font-weight: 600;
+  font-size: 32px;
+}
+
+.profile-card {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 40px;
+  margin-bottom: 30px;
+  transition: var(--transition);
+}
+
+.profile-card:hover {
+  box-shadow: var(--shadow-hover);
+}
+
+.profile-info {
+  margin-bottom: 30px;
+}
+
+.profile-info p {
+  margin-bottom: 15px;
+  padding: 12px 15px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  display: flex;
+}
+
+.profile-info strong {
+  min-width: 100px;
+  color: var(--text-light);
+  margin-right: 15px;
+}
+
+.logout-btn {
+  background: var(--danger);
+  color: white;
+  border: none;
+  border-radius: var(--radius);
+  padding: 14px 28px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: var(--transition);
+  display: block;
+  margin: 0 auto;
+  width: 200px;
+  text-align: center;
+}
+
+.logout-btn:hover {
+  background: #d32f2f;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(244, 67, 54, 0.2);
+}
+
+@media (max-width: 768px) {
+  .login-card {
+    padding: 30px 20px;
+  }
+  
+  .profile-container {
+    padding: 20px 15px;
+  }
+  
+  .profile-card {
+    padding: 25px 20px;
+  }
+  
+  .profile-info p {
+    flex-direction: column;
+  }
+  
+  .profile-info strong {
+    margin-bottom: 5px;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.login-card, .profile-card {
+  animation: fadeIn 0.5s ease-out;
+}
